@@ -13,7 +13,7 @@ jobs:
     runs-on: windows-2022
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Build
         id: build
@@ -23,7 +23,7 @@ jobs:
           ASEPRITE_VERSION: ${{ inputs.version }}
 
       - name: Archive
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: aseprite-${{ steps.build.outputs.ASEPRITE_VERSION }}
           path: github
